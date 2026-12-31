@@ -1,10 +1,10 @@
 {
-  "versionCode": 40,
-  "versionName": "1.8.5",
-  "apkUrl": "https://github.com/haithamak20/cadviewpro-updates/releases/download/v1.8.5/CADViewPro-v1.8.5.apk",
-  "sha256": "6f60553061cd6845bce3361b4067010dd61bc64e0bae4b9784be0b66a265ef5a",
-  "sizeBytes": 43318921,
-  "releasedAt": "2026-12-31T20:34:30Z",
-  "notes": "نسخة تجريبية جديدة (v1.8.5) لاختبار التحديث التلقائي المباشر من v1.8.4 (إصدار خاص هيثم عكليك)",
+  "versionCode": 41,
+  "versionName": "1.9.0",
+  "apkUrl": "https://github.com/haithamak20/cadviewpro-updates/releases/download/v1.9.0/CADViewPro-v1.9.0.apk",
+  "sha256": "5aa07601f7e06a85068de51b86a6fff21eb5e5ee8b291f6d2b4009b82154d81d",
+  "sizeBytes": 43323098,
+  "releasedAt": "2026-12-31T22:28:30Z",
+  "notes": "إصدار v1.9.0 بعد تدقيق 10 وكلاء: إصلاحات المساحة و Civil 3D وأدوات الرسم والأبعاد والتعديل، وتحديثات PDF/SVG/glTF، وتحسين السرعة والذاكرة، وتشديد أمان روابط التحديث (إصدار خاص هيثم عكليك)",
   "forceUpdate": false
 }
