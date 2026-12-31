@@ -1,0 +1,10 @@
+{
+  "versionCode": 35,
+  "versionName": "1.8.0",
+  "apkUrl": "https://github.com/haithamak20/cadviewpro-updates/releases/download/v1.8.0/CADViewPro-v1.8.0.apk",
+  "sha256": "261B05A52B7E8F161EF8ED812411A744050F519E96915C66B7E43F0E6993C5C6",
+  "sizeBytes": 43318921,
+  "releasedAt": "2026-12-31T20:03:11Z",
+  "notes": "CAD View Pro v1.8.0 — نظام فحص التحديثات التلقائي عبر GitHub، تفعيل الشبكة الهندسية تلقائيًا، وإصلاحات شاملة لأدوات الرسم والتعديل والطباعة.",
+  "forceUpdate": false
+}
