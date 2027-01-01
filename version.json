@@ -1,10 +1,10 @@
 {
-    "versionCode":  47,
-    "versionName":  "1.0.0",
-    "apkUrl":  "https://github.com/haithamak20/cadviewpro-updates/releases/download/v1.0.0/CADViewPro-v1.0.0.apk",
-    "sha256":  "fbca4b72cfa5c37e87ea5fe8702d4fac74a95c2860f874c3fe1db67e2c721451",
-    "sizeBytes":  43949867,
-    "releasedAt":  "2027-01-01T18:20:00Z",
-    "notes":  "CAD View Pro v1.0.0 â€” Ø¥ØµØ¯Ø§Ø± Ø®Ø§Øµ - Ù…. Ù‡ÙŠØ«Ù… Ø¹ÙƒÙ„ÙŠÙƒ | Ø§Ø®ØªÙŠØ§Ø± Ø§Ù„Ù„ØºØ© Ø¹Ù†Ø¯ Ø£ÙˆÙ„ ØªØ´ØºÙŠÙ„ØŒ Ø´Ø±ÙŠØ· Ø®ØµØ§Ø¦Øµ Ø§Ù†Ø³ÙŠØ§Ø¨ÙŠØŒ Ø­ÙØ¸ ÙˆØ­ÙØ¸ Ø¨Ø§Ø³Ù… Ù…Ù† Ø§Ù„Ø´Ø±ÙŠØ· Ø§Ù„Ø¹Ù„ÙˆÙŠØŒ Ù‚Ø§Ø¦Ù…Ø© Ø¥Ø¹Ø¯Ø§Ø¯Ø§Øª Ø£Ù†ÙŠÙ‚Ø© ÙˆÙ…Ø¨Ø³Ø·Ø©ØŒ ÙˆÙ‚ØµØ© ØªØ·ÙˆÙŠØ± Ø§Ù„ØªØ·Ø¨ÙŠÙ‚.",
-    "forceUpdate":  false
+  "versionCode": 47,
+  "versionName": "1.0.0",
+  "apkUrl": "https://github.com/haithamak20/cadviewpro-updates/releases/download/v1.0.0/CADViewPro-v1.0.0.apk",
+  "sha256": "fbca4b72cfa5c37e87ea5fe8702d4fac74a95c2860f874c3fe1db67e2c721451",
+  "sizeBytes": 43949867,
+  "releasedAt": "2027-01-01T18:20:00Z",
+  "notes": "CAD View Pro v1.0.0 — إصدار خاص - م. هيثم عكليك | اختيار اللغة عند أول تشغيل، شريط خصائص انسيابي، حفظ وحفظ باسم من الشريط العلوي، قائمة إعدادات أنيقة ومبسطة، وقصة تطوير التطبيق.",
+  "forceUpdate": false
 }
